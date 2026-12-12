@@ -3,7 +3,7 @@ import { FileText, Github, Globe, Instagram, Linkedin, MessageCircle, type Lucid
 /** Everything you'll ever edit lives in this file. */
 export const profile = {
   name: "Jebril Aabed",
-  role: "Software Engineering Student / Frontend Developer / Tech Content Creator",
+  role: "Software Engineering / Web Developer (MERN Stack) / Tech Content Creator",
   tagline: "Exploring technology, AI, and the ideas behind digital experiences.",
   status: "Available for collaborations",
   /** Personal profile portrait. */
